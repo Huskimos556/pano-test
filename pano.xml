@@ -1,0 +1,309 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tour start="node1" apprev="20966" appversion="7.1.6" hassounds="0">
+  <panorama id="node1">
+    <input leveltileurl="tiles/node1/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="510" levelbias="0.400" height="523" width="523">
+      <level predecode="0" preload="0" height="523" width="523"/>
+      <level predecode="1" preload="1" height="261" width="261"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="64.1439" fovmode="0">
+      <start tilt="-3.45" projection="4" pan="-71.3" fov="70"/>
+      <flyin tilt="-3.41" projection="9" pan="-78.83" fov="74.6"/>
+      <min tilt="-48.5231" fovpixel="2" pan="-180"/>
+      <max tilt="48.5231" fovfisheye="360" fovstereographic="270" pan="180" fov="120"/>
+    </view>
+    <userdata longitude="" customnodeid="" latitude="" datetime="" info="" tags="期末" nodeid="node1" comment="" source="" description="" title="" author="" copyright="" heading="64.1439">
+      <mapcoords mapid="FloorPlan01" x="0.315857" y="-0.314484" x_floorplan_percent="18.4443" y_floorplan_percent="27.458"/>
+    </userdata>
+    <hotspots smoothmovement="0" wordwrap="1" height="20" width="180">
+      <label borderradius="1" textalpha="1" borderalpha="1" border="1" bordercolor="0x000000" background="1" enabled="1" textcolor="0x000000" backgroundcolor="0xffffff" backgroundalpha="1" wordwrap="1" height="20" width="180"/>
+      <polystyle mode="0" backgroundcolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1" bordercolor="0x0000ff" handcursor="1"/>
+      <hotspot target="$fwd" url="{node2}" tilt="-2.8" description="" pan="-70.08" id="Point01" title="" skinid="ht_node"/>
+      <hotspot target="$fwd" url="{node3}" tilt="-3.1" description="" pan="-39.68" id="Point02" title="" skinid="ht_node"/>
+      <hotspot target="$fwd" url="{node5}" tilt="-3.18" description="" pan="-54.12" id="Point03" title="" skinid="ht_node"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" zoomafterinfov="90" type="crossdissolve" blendcolor="0x000000" enabled="1" zoomspeed="2" zoomfov="20" blendtime="1" zoomoutpause="1" delay="none" zoomafteroutfov="20" zoomin="0" softedge="0"/>
+    <animation syncanimationwithvideo="0" clipsrandom="0" animsequence="Animation01" useinautorotation="0"/>
+    <control lockedwheel="0" lockedkeyboardzoom="0" contextvr="1" dblclickfullscreen="0" invertwheel="0" lockedkeyboard="0" lockedmouse="0" contextprojections="0" rubberband="0" contextfullscreen="1" sensitivity="8" speedwheel="1" invertcontrol="1" hideabout="0" zoomcentercursor="1" simulatemass="1"/>
+  </panorama>
+  <panorama id="node3">
+    <input leveltileurl="tiles/node3/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="510" levelbias="0.400" height="509" width="509">
+      <level predecode="1" preload="1" height="509" width="509"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="-26.0978" fovmode="0">
+      <start tilt="-9.12" projection="4" pan="170.96" fov="70"/>
+      <flyin tilt="-90" projection="9" pan="0" fov="170"/>
+      <min tilt="-49.4796" fovpixel="2" pan="-180"/>
+      <max tilt="49.4796" fovfisheye="360" fovstereographic="270" pan="180" fov="120"/>
+    </view>
+    <userdata longitude="" customnodeid="" latitude="" datetime="" info="" tags="期末" nodeid="node3" comment="" source="" description="" title="" author="" copyright="" heading="-26.0978">
+      <mapcoords mapid="FloorPlan01" x="0.563049" y="-0.379028" x_floorplan_percent="32.8789" y_floorplan_percent="33.0935"/>
+    </userdata>
+    <hotspots smoothmovement="0" wordwrap="1" height="20" width="180">
+      <label borderradius="1" textalpha="1" borderalpha="1" border="1" bordercolor="0x000000" background="1" enabled="1" textcolor="0x000000" backgroundcolor="0xffffff" backgroundalpha="1" wordwrap="1" height="20" width="180"/>
+      <polystyle mode="0" backgroundcolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1" bordercolor="0x0000ff" handcursor="1"/>
+      <hotspot target="$fwd" url="{node1}" tilt="-5.84" description="" pan="-310.35" id="Point01" title="" skinid="ht_node"/>
+      <hotspot target="$fwd" url="{node5}" tilt="-5.98" description="" pan="-191.13" id="Point02" title="" skinid="ht_node"/>
+      <hotspot target="$fwd" url="{node2}" tilt="-6.57" description="" pan="-220.53" id="Point03" title="" skinid="ht_node"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" zoomafterinfov="90" type="crossdissolve" blendcolor="0x000000" enabled="1" zoomspeed="2" zoomfov="20" blendtime="1" zoomoutpause="1" delay="none" zoomafteroutfov="20" zoomin="0" softedge="0"/>
+    <animation syncanimationwithvideo="0" clipsrandom="0" animsequence="Animation01" useinautorotation="0"/>
+    <control lockedwheel="0" lockedkeyboardzoom="0" contextvr="1" dblclickfullscreen="0" invertwheel="0" lockedkeyboard="0" lockedmouse="0" contextprojections="0" rubberband="0" contextfullscreen="1" sensitivity="8" speedwheel="1" invertcontrol="1" hideabout="0" zoomcentercursor="1" simulatemass="1"/>
+  </panorama>
+  <panorama id="node5">
+    <input leveltileurl="tiles/node5/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="510" levelbias="0.400" height="510" width="510">
+      <level predecode="1" preload="1" height="510" width="510"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="28.218" fovmode="0">
+      <start tilt="-2.23" projection="4" pan="26.85" fov="70"/>
+      <flyin tilt="-90" projection="9" pan="0" fov="170"/>
+      <min tilt="-49.2744" fovpixel="2" pan="-180"/>
+      <max tilt="49.2744" fovfisheye="360" fovstereographic="270" pan="180" fov="120"/>
+    </view>
+    <userdata longitude="" customnodeid="" latitude="" datetime="" info="" tags="期末" nodeid="node5" comment="" source="" description="" title="" author="" copyright="" heading="28.218">
+      <mapcoords mapid="FloorPlan01" x="0.585022" y="-0.450439" x_floorplan_percent="34.162" y_floorplan_percent="39.3285"/>
+    </userdata>
+    <hotspots smoothmovement="0" wordwrap="1" height="20" width="180">
+      <label borderradius="1" textalpha="1" borderalpha="1" border="1" bordercolor="0x000000" background="1" enabled="1" textcolor="0x000000" backgroundcolor="0xffffff" backgroundalpha="1" wordwrap="1" height="20" width="180"/>
+      <polystyle mode="0" backgroundcolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1" bordercolor="0x0000ff" handcursor="1"/>
+      <hotspot target="$fwd" url="{node3}" tilt="-5.07" description="" pan="-319.48" id="Point01" title="" skinid="ht_node"/>
+      <hotspot target="$fwd" url="{node1}" tilt="-5.26" description="" pan="-269.6" id="Point02" title="" skinid="ht_node"/>
+      <hotspot target="$fwd" url="{node2}" tilt="-5.14" description="" pan="-193.14" id="Point03" title="" skinid="ht_node"/>
+      <hotspot target="$fwd" url="{node7}" tilt="1.51" description="" pan="-79.39" id="Point04" title="" skinid="ht_node"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" zoomafterinfov="90" type="crossdissolve" blendcolor="0x000000" enabled="1" zoomspeed="2" zoomfov="20" blendtime="1" zoomoutpause="1" delay="none" zoomafteroutfov="20" zoomin="0" softedge="0"/>
+    <animation syncanimationwithvideo="0" clipsrandom="0" animsequence="Animation01" useinautorotation="0"/>
+    <control lockedwheel="0" lockedkeyboardzoom="0" contextvr="1" dblclickfullscreen="0" invertwheel="0" lockedkeyboard="0" lockedmouse="0" contextprojections="0" rubberband="0" contextfullscreen="1" sensitivity="8" speedwheel="1" invertcontrol="1" hideabout="0" zoomcentercursor="1" simulatemass="1"/>
+  </panorama>
+  <panorama id="node2">
+    <input leveltileurl="tiles/node2/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="510" levelbias="0.400" height="518" width="518">
+      <level predecode="0" preload="0" height="518" width="518"/>
+      <level predecode="1" preload="1" height="259" width="259"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="13.4133" fovmode="0">
+      <start tilt="-7.71" projection="4" pan="122.18" fov="70"/>
+      <flyin tilt="-90" projection="9" pan="0" fov="170"/>
+      <min tilt="-48.7958" fovpixel="2" pan="-180"/>
+      <max tilt="48.7958" fovfisheye="360" fovstereographic="270" pan="180" fov="120"/>
+    </view>
+    <userdata longitude="" customnodeid="" latitude="" datetime="" info="" tags="期末" nodeid="node2" comment="" source="" description="" title="" author="" copyright="" heading="13.4133">
+      <mapcoords mapid="FloorPlan01" x="0.524597" y="-0.520477" x_floorplan_percent="30.6335" y_floorplan_percent="45.4436"/>
+    </userdata>
+    <hotspots smoothmovement="0" wordwrap="1" height="20" width="180">
+      <label borderradius="1" textalpha="1" borderalpha="1" border="1" bordercolor="0x000000" background="1" enabled="1" textcolor="0x000000" backgroundcolor="0xffffff" backgroundalpha="1" wordwrap="1" height="20" width="180"/>
+      <polystyle mode="0" backgroundcolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1" bordercolor="0x0000ff" handcursor="1"/>
+      <hotspot target="$fwd" url="{node5}" tilt="-6.19" description="" pan="-21.17" id="Point01" title="" skinid="ht_node"/>
+      <hotspot target="$fwd" url="{node3}" tilt="-4.87" description="" pan="-0.62" id="Point02" title="" skinid="ht_node"/>
+      <hotspot target="$fwd" url="{node1}" tilt="-5.46" description="" pan="-305.99" id="Point03" title="" skinid="ht_node"/>
+      <hotspot target="$fwd" url="{node4}" tilt="-2.36" description="" pan="-114.04" id="Point04" title="" skinid="ht_node"/>
+      <hotspot target="$fwd" url="{node6}" tilt="-2.26" description="" pan="-101.12" id="Point05" title="" skinid="ht_node"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" zoomafterinfov="90" type="crossdissolve" blendcolor="0x000000" enabled="1" zoomspeed="2" zoomfov="20" blendtime="1" zoomoutpause="1" delay="none" zoomafteroutfov="20" zoomin="0" softedge="0"/>
+    <animation syncanimationwithvideo="0" clipsrandom="0" animsequence="Animation01" useinautorotation="0"/>
+    <control lockedwheel="0" lockedkeyboardzoom="0" contextvr="1" dblclickfullscreen="0" invertwheel="0" lockedkeyboard="0" lockedmouse="0" contextprojections="0" rubberband="0" contextfullscreen="1" sensitivity="8" speedwheel="1" invertcontrol="1" hideabout="0" zoomcentercursor="1" simulatemass="1"/>
+  </panorama>
+  <panorama id="node6">
+    <input leveltileurl="tiles/node6/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="510" levelbias="0.400" height="523" width="523">
+      <level predecode="0" preload="0" height="523" width="523"/>
+      <level predecode="1" preload="1" height="261" width="261"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="-95.3308" fovmode="0">
+      <start tilt="-4.29" projection="4" pan="-117.35" fov="70"/>
+      <flyin tilt="-90" projection="9" pan="0" fov="170"/>
+      <min tilt="-48.6599" fovpixel="2" pan="-180"/>
+      <max tilt="48.6599" fovfisheye="360" fovstereographic="270" pan="180" fov="120"/>
+    </view>
+    <userdata longitude="" customnodeid="" latitude="" datetime="" info="" tags="Pano2VR6" nodeid="node6" comment="" source="" description="" title="" author="" copyright="" heading="-95.3308">
+      <mapcoords mapid="FloorPlan01" x="0.652313" y="-0.576782" x_floorplan_percent="38.0914" y_floorplan_percent="50.3597"/>
+    </userdata>
+    <hotspots smoothmovement="0" wordwrap="1" height="20" width="180">
+      <label borderradius="1" textalpha="1" borderalpha="1" border="1" bordercolor="0x000000" background="1" enabled="1" textcolor="0x000000" backgroundcolor="0xffffff" backgroundalpha="1" wordwrap="1" height="20" width="180"/>
+      <polystyle mode="0" backgroundcolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1" bordercolor="0x0000ff" handcursor="1"/>
+      <hotspot target="$fwd" url="{node2}" tilt="-5.18" description="" pan="-28.24" id="Point01" title="" skinid="ht_node"/>
+      <hotspot target="$fwd" url="{node7}" tilt="-5.64" description="" pan="-101.1" id="Point02" title="" skinid="ht_node"/>
+      <hotspot target="$fwd" url="{node8}" tilt="-5.06" description="" pan="-305.64" id="Point03" title="" skinid="ht_node"/>
+      <hotspot target="$fwd" url="{node4}" tilt="-3.2" description="" pan="-228.65" id="Point04" title="" skinid="ht_node"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" zoomafterinfov="90" type="crossdissolve" blendcolor="0x000000" enabled="1" zoomspeed="2" zoomfov="20" blendtime="1" zoomoutpause="1" delay="none" zoomafteroutfov="20" zoomin="0" softedge="0"/>
+    <animation syncanimationwithvideo="0" clipsrandom="0" animsequence="Animation01" useinautorotation="0"/>
+    <control lockedwheel="0" lockedkeyboardzoom="0" contextvr="1" dblclickfullscreen="0" invertwheel="0" lockedkeyboard="0" lockedmouse="0" contextprojections="0" rubberband="0" contextfullscreen="1" sensitivity="8" speedwheel="1" invertcontrol="1" hideabout="0" zoomcentercursor="1" simulatemass="1"/>
+  </panorama>
+  <panorama id="node7">
+    <input leveltileurl="tiles/node7/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="510" levelbias="0.400" height="520" width="520">
+      <level predecode="0" preload="0" height="520" width="520"/>
+      <level predecode="1" preload="1" height="260" width="260"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="-224.535" fovmode="0">
+      <start tilt="-0.38" projection="4" pan="122.39" fov="70"/>
+      <flyin tilt="-90" projection="9" pan="0" fov="170"/>
+      <min tilt="-48.6865" fovpixel="2" pan="-180"/>
+      <max tilt="48.6865" fovfisheye="360" fovstereographic="270" pan="180" fov="120"/>
+    </view>
+    <userdata longitude="" customnodeid="" latitude="" datetime="" info="" tags="Pano2VR6" nodeid="node7" comment="" source="" description="" title="" author="" copyright="" heading="-224.535">
+      <mapcoords mapid="FloorPlan01" x="0.661926" y="-0.475159" x_floorplan_percent="38.6528" y_floorplan_percent="41.4868"/>
+    </userdata>
+    <hotspots smoothmovement="0" wordwrap="1" height="20" width="180">
+      <label borderradius="1" textalpha="1" borderalpha="1" border="1" bordercolor="0x000000" background="1" enabled="1" textcolor="0x000000" backgroundcolor="0xffffff" backgroundalpha="1" wordwrap="1" height="20" width="180"/>
+      <polystyle mode="0" backgroundcolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1" bordercolor="0x0000ff" handcursor="1"/>
+      <hotspot target="$fwd" url="{node5}" tilt="-4.14" description="" pan="-153.95" id="Point01" title="" skinid="ht_node"/>
+      <hotspot target="$fwd" url="{node6}" tilt="-2.2" description="" pan="-62.76" id="Point02" title="" skinid="ht_node"/>
+      <hotspot target="$fwd" url="{node2}" tilt="-3.32" description="" pan="-116.56" id="Point03" title="" skinid="ht_node"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" zoomafterinfov="90" type="crossdissolve" blendcolor="0x000000" enabled="1" zoomspeed="2" zoomfov="20" blendtime="1" zoomoutpause="1" delay="none" zoomafteroutfov="20" zoomin="0" softedge="0"/>
+    <animation syncanimationwithvideo="0" clipsrandom="0" animsequence="Animation01" useinautorotation="0"/>
+    <control lockedwheel="0" lockedkeyboardzoom="0" contextvr="1" dblclickfullscreen="0" invertwheel="0" lockedkeyboard="0" lockedmouse="0" contextprojections="0" rubberband="0" contextfullscreen="1" sensitivity="8" speedwheel="1" invertcontrol="1" hideabout="0" zoomcentercursor="1" simulatemass="1"/>
+  </panorama>
+  <panorama id="node8">
+    <input leveltileurl="tiles/node8/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="510" levelbias="0.400" height="524" width="524">
+      <level predecode="0" preload="0" height="524" width="524"/>
+      <level predecode="1" preload="1" height="262" width="262"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="-179.646" fovmode="0">
+      <start tilt="0.68" projection="4" pan="-23.46" fov="70"/>
+      <flyin tilt="-90" projection="9" pan="0" fov="170"/>
+      <min tilt="-48.5817" fovpixel="2" pan="-180"/>
+      <max tilt="48.5817" fovfisheye="360" fovstereographic="270" pan="180" fov="120"/>
+    </view>
+    <userdata longitude="" customnodeid="" latitude="" datetime="" info="" tags="Pano2VR6" nodeid="node8" comment="" source="" description="" title="" author="" copyright="" heading="-179.646">
+      <mapcoords mapid="FloorPlan01" x="0.598755" y="-0.675659" x_floorplan_percent="34.9639" y_floorplan_percent="58.9928"/>
+    </userdata>
+    <hotspots smoothmovement="0" wordwrap="1" height="20" width="180">
+      <label borderradius="1" textalpha="1" borderalpha="1" border="1" bordercolor="0x000000" background="1" enabled="1" textcolor="0x000000" backgroundcolor="0xffffff" backgroundalpha="1" wordwrap="1" height="20" width="180"/>
+      <polystyle mode="0" backgroundcolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1" bordercolor="0x0000ff" handcursor="1"/>
+      <hotspot target="$fwd" url="{node6}" tilt="-1.85" description="" pan="-208.41" id="Point01" title="" skinid="ht_node"/>
+      <hotspot target="$fwd" url="{node4}" tilt="-5.31" description="" pan="-292.81" id="Point02" title="" skinid="ht_node"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" zoomafterinfov="90" type="crossdissolve" blendcolor="0x000000" enabled="1" zoomspeed="2" zoomfov="20" blendtime="1" zoomoutpause="1" delay="none" zoomafteroutfov="20" zoomin="0" softedge="0"/>
+    <animation syncanimationwithvideo="0" clipsrandom="0" animsequence="Animation01" useinautorotation="0"/>
+    <control lockedwheel="0" lockedkeyboardzoom="0" contextvr="1" dblclickfullscreen="0" invertwheel="0" lockedkeyboard="0" lockedmouse="0" contextprojections="0" rubberband="0" contextfullscreen="1" sensitivity="8" speedwheel="1" invertcontrol="1" hideabout="0" zoomcentercursor="1" simulatemass="1"/>
+  </panorama>
+  <panorama id="node4">
+    <input leveltileurl="tiles/node4/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="510" levelbias="0.400" height="520" width="520">
+      <level predecode="0" preload="0" height="520" width="520"/>
+      <level predecode="1" preload="1" height="260" width="260"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="-62.4375" fovmode="0">
+      <start tilt="-3.58" projection="4" pan="123.75" fov="70"/>
+      <flyin tilt="-90" projection="9" pan="0" fov="170"/>
+      <min tilt="-48.7377" fovpixel="2" pan="-180"/>
+      <max tilt="48.7377" fovfisheye="360" fovstereographic="270" pan="180" fov="120"/>
+    </view>
+    <userdata longitude="" customnodeid="" latitude="" datetime="" info="" tags="期末" nodeid="node4" comment="" source="" description="" title="" author="" copyright="" heading="-62.4375">
+      <mapcoords mapid="FloorPlan01" x="0.87616" y="-0.797882" x_floorplan_percent="51.1628" y_floorplan_percent="69.6643"/>
+    </userdata>
+    <hotspots smoothmovement="0" wordwrap="1" height="20" width="180">
+      <label borderradius="1" textalpha="1" borderalpha="1" border="1" bordercolor="0x000000" background="1" enabled="1" textcolor="0x000000" backgroundcolor="0xffffff" backgroundalpha="1" wordwrap="1" height="20" width="180"/>
+      <polystyle mode="0" backgroundcolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1" bordercolor="0x0000ff" handcursor="1"/>
+      <hotspot target="$fwd" url="{node2}" tilt="-2.59" description="" pan="-10.23" id="Point01" title="" skinid="ht_node"/>
+      <hotspot target="$fwd" url="{node6}" tilt="-2.05" description="" pan="-16.45" id="Point02" title="" skinid="ht_node"/>
+      <hotspot target="$fwd" url="{node9}" tilt="-1.85" description="" pan="-245.18" id="Point03" title="" skinid="ht_node"/>
+      <hotspot target="$fwd" url="{node10}" tilt="-5.4" description="" pan="-185.74" id="Point04" title="" skinid="ht_node"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" zoomafterinfov="90" type="crossdissolve" blendcolor="0x000000" enabled="1" zoomspeed="2" zoomfov="20" blendtime="1" zoomoutpause="1" delay="none" zoomafteroutfov="20" zoomin="0" softedge="0"/>
+    <animation syncanimationwithvideo="0" clipsrandom="0" animsequence="Animation01" useinautorotation="0"/>
+    <control lockedwheel="0" lockedkeyboardzoom="0" contextvr="1" dblclickfullscreen="0" invertwheel="0" lockedkeyboard="0" lockedmouse="0" contextprojections="0" rubberband="0" contextfullscreen="1" sensitivity="8" speedwheel="1" invertcontrol="1" hideabout="0" zoomcentercursor="1" simulatemass="1"/>
+  </panorama>
+  <panorama id="node10">
+    <input leveltileurl="tiles/node10/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="510" levelbias="0.400" height="523" width="523">
+      <level predecode="0" preload="0" height="523" width="523"/>
+      <level predecode="1" preload="1" height="261" width="261"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="-152.825" fovmode="0">
+      <start tilt="0" projection="4" pan="0" fov="70"/>
+      <flyin tilt="-90" projection="9" pan="0" fov="170"/>
+      <min tilt="-48.6256" fovpixel="2" pan="-180"/>
+      <max tilt="48.6256" fovfisheye="360" fovstereographic="270" pan="180" fov="120"/>
+    </view>
+    <userdata longitude="" customnodeid="" latitude="" datetime="" info="" tags="Pano2VR6" nodeid="node10" comment="" source="" description="" title="" author="" copyright="" heading="-152.825">
+      <mapcoords mapid="FloorPlan01" x="0.975037" y="-0.852814" x_floorplan_percent="56.9366" y_floorplan_percent="74.4604"/>
+    </userdata>
+    <hotspots smoothmovement="0" wordwrap="1" height="20" width="180">
+      <label borderradius="1" textalpha="1" borderalpha="1" border="1" bordercolor="0x000000" background="1" enabled="1" textcolor="0x000000" backgroundcolor="0xffffff" backgroundalpha="1" wordwrap="1" height="20" width="180"/>
+      <polystyle mode="0" backgroundcolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1" bordercolor="0x0000ff" handcursor="1"/>
+      <hotspot target="$fwd" url="{node4}" tilt="-1.98" description="" pan="-94.89" id="Point01" title="" skinid="ht_node"/>
+      <hotspot target="$fwd" url="{node9}" tilt="-1.69" description="" pan="-44.51" id="Point02" title="" skinid="ht_node"/>
+      <hotspot target="$fwd" url="{node11}" tilt="-1.03" description="" pan="-331.21" id="Point03" title="" skinid="ht_node"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" zoomafterinfov="90" type="crossdissolve" blendcolor="0x000000" enabled="1" zoomspeed="2" zoomfov="20" blendtime="1" zoomoutpause="1" delay="none" zoomafteroutfov="20" zoomin="0" softedge="0"/>
+    <animation syncanimationwithvideo="0" clipsrandom="0" animsequence="Animation01" useinautorotation="0"/>
+    <control lockedwheel="0" lockedkeyboardzoom="0" contextvr="1" dblclickfullscreen="0" invertwheel="0" lockedkeyboard="0" lockedmouse="0" contextprojections="0" rubberband="0" contextfullscreen="1" sensitivity="8" speedwheel="1" invertcontrol="1" hideabout="0" zoomcentercursor="1" simulatemass="1"/>
+  </panorama>
+  <panorama id="node9">
+    <input leveltileurl="tiles/node9/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="510" levelbias="0.400" height="514" width="514">
+      <level predecode="0" preload="0" height="514" width="514"/>
+      <level predecode="1" preload="1" height="257" width="257"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="83.1547" fovmode="0">
+      <start tilt="0" projection="4" pan="0" fov="70"/>
+      <flyin tilt="-90" projection="9" pan="0" fov="170"/>
+      <min tilt="-49.077" fovpixel="2" pan="-180"/>
+      <max tilt="49.077" fovfisheye="360" fovstereographic="270" pan="180" fov="120"/>
+    </view>
+    <userdata longitude="" customnodeid="" latitude="" datetime="" info="" tags="Pano2VR6" nodeid="node9" comment="" source="" description="" title="" author="" copyright="" heading="83.1547">
+      <mapcoords mapid="FloorPlan01" x="0.873413" y="-0.885773" x_floorplan_percent="51.0024" y_floorplan_percent="77.3381"/>
+    </userdata>
+    <hotspots smoothmovement="0" wordwrap="1" height="20" width="180">
+      <label borderradius="1" textalpha="1" borderalpha="1" border="1" bordercolor="0x000000" background="1" enabled="1" textcolor="0x000000" backgroundcolor="0xffffff" backgroundalpha="1" wordwrap="1" height="20" width="180"/>
+      <polystyle mode="0" backgroundcolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1" bordercolor="0x0000ff" handcursor="1"/>
+      <hotspot target="$fwd" url="{node4}" tilt="-7.33" description="" pan="-278.09" id="Point01" title="" skinid="ht_node"/>
+      <hotspot target="$fwd" url="{node10}" tilt="-6.31" description="" pan="-349.2" id="Point02" title="" skinid="ht_node"/>
+      <hotspot target="$fwd" url="{node11}" tilt="-1.93" description="" pan="-48.21" id="Point03" title="" skinid="ht_node"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" zoomafterinfov="90" type="crossdissolve" blendcolor="0x000000" enabled="1" zoomspeed="2" zoomfov="20" blendtime="1" zoomoutpause="1" delay="none" zoomafteroutfov="20" zoomin="0" softedge="0"/>
+    <animation syncanimationwithvideo="0" clipsrandom="0" animsequence="Animation01" useinautorotation="0"/>
+    <control lockedwheel="0" lockedkeyboardzoom="0" contextvr="1" dblclickfullscreen="0" invertwheel="0" lockedkeyboard="0" lockedmouse="0" contextprojections="0" rubberband="0" contextfullscreen="1" sensitivity="8" speedwheel="1" invertcontrol="1" hideabout="0" zoomcentercursor="1" simulatemass="1"/>
+  </panorama>
+  <panorama id="node11">
+    <input leveltileurl="tiles/node11/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="510" levelbias="0.400" height="521" width="521">
+      <level predecode="0" preload="0" height="521" width="521"/>
+      <level predecode="1" preload="1" height="260" width="260"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="63.1092" fovmode="0">
+      <start tilt="-0.08" projection="4" pan="130.5" fov="70"/>
+      <flyin tilt="-90" projection="9" pan="0" fov="170"/>
+      <min tilt="-48.7208" fovpixel="2" pan="-180"/>
+      <max tilt="48.7208" fovfisheye="360" fovstereographic="270" pan="180" fov="120"/>
+    </view>
+    <userdata longitude="" customnodeid="" latitude="" datetime="" info="" tags="Pano2VR6" nodeid="node11" comment="" source="" description="" title="" author="" copyright="" heading="63.1092">
+      <mapcoords mapid="FloorPlan01" x="0.979156" y="-0.979156" x_floorplan_percent="57.1772" y_floorplan_percent="85.4916"/>
+    </userdata>
+    <hotspots smoothmovement="0" wordwrap="1" height="20" width="180">
+      <label borderradius="1" textalpha="1" borderalpha="1" border="1" bordercolor="0x000000" background="1" enabled="1" textcolor="0x000000" backgroundcolor="0xffffff" backgroundalpha="1" wordwrap="1" height="20" width="180"/>
+      <polystyle mode="0" backgroundcolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1" bordercolor="0x0000ff" handcursor="1"/>
+      <hotspot target="$fwd" url="{node9}" tilt="-5.83" description="" pan="-248.37" id="Point01" title="" skinid="ht_node"/>
+      <hotspot target="$fwd" url="{node10}" tilt="-5.86" description="" pan="-295.26" id="Point02" title="" skinid="ht_node"/>
+      <hotspot target="$fwd" url="{node4}" tilt="-5.93" description="" pan="-267.17" id="Point03" title="" skinid="ht_node"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" zoomafterinfov="90" type="crossdissolve" blendcolor="0x000000" enabled="1" zoomspeed="2" zoomfov="20" blendtime="1" zoomoutpause="1" delay="none" zoomafteroutfov="20" zoomin="0" softedge="0"/>
+    <animation syncanimationwithvideo="0" clipsrandom="0" animsequence="Animation01" useinautorotation="0"/>
+    <control lockedwheel="0" lockedkeyboardzoom="0" contextvr="1" dblclickfullscreen="0" invertwheel="0" lockedkeyboard="0" lockedmouse="0" contextprojections="0" rubberband="0" contextfullscreen="1" sensitivity="8" speedwheel="1" invertcontrol="1" hideabout="0" zoomcentercursor="1" simulatemass="1"/>
+  </panorama>
+  <masternode>
+    <userdata tags="" comment="" description="" title="" author="" copyright=""/>
+    <animationsequences>
+      <sequence title="Animation01"/>
+    </animationsequences>
+  </masternode>
+  <map bgcolor="rgba(255, 255, 255, 1)" crispedges="0" tileformat="jpg" type="file" index="0" transparent="0" floorplannorth="0" id="FloorPlan01" title="" height="834" width="1247" zoomlevels="1"/>
+</tour>
